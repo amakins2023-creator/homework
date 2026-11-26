@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>My Profile and Favourite Colours</h2>
+<p id="profile"></p>
+<p id="pet"></p>
+<p id="favcolor"></p>
+<p id="before"></p>
+<p id="after"></p>
+<script>
+var student = {
+  name: "John Doe",
+  age: 20,
+  pet: "Dog",
+  favcolor: "Blue"
+};
+
+var colors = ["Red", "Green", "Blue", "Yellow"];
+
+document.getElementById("profile").innerHTML = "Name: " + student.name + " Favourite sport: " + student["favSport"];
+document.getElementById("pet").innerHTML = "Pet: " + student.pet;
+document.getElementById("favcolor").innerHTML = " My favourite color is " + colors[3];
+document.getElementById("before").innerHTML = "Before pop: " + colors.join("*") + " (" + colors.length + "colors)";
+color.pop();
+
+</script>
+</body>
+</html>
